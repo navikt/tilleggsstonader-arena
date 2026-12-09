@@ -10,14 +10,14 @@ version = "1.0.0"
 plugins {
     application
 
-    kotlin("jvm") version "2.4.10"
-    id("com.diffplug.spotless") version "8.9.0"
-    id("io.github.ben-manes.versions") version "0.61.0"
+    kotlin("jvm") version "2.4.21"
+    id("com.diffplug.spotless") version "8.12.0"
+    id("io.github.ben-manes.versions") version "0.67.0"
     id("se.patrikerdes.use-latest-versions") version "0.2.19"
 
-    id("org.springframework.boot") version "4.1.1"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    kotlin("plugin.spring") version "2.4.10"
+    kotlin("plugin.spring") version "2.4.21"
 }
 
 repositories {
@@ -54,7 +54,7 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-reflect")
 
     implementation("org.springframework.boot:spring-boot-starter-data-jdbc")
-    implementation("com.oracle.database.jdbc:ojdbc8:23.26.3.0.0")
+    implementation("com.oracle.database.jdbc:ojdbc8:23.26.4.0.0")
 
     // Logging
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
@@ -76,7 +76,7 @@ dependencies {
 
     // Test
     testImplementation("org.springframework.boot:spring-boot-starter-test")
-    testImplementation("io.mockk:mockk:1.14.11")
+    testImplementation("io.mockk:mockk:1.14.13")
 
     testImplementation("org.springframework.boot:spring-boot-starter-flyway")
     testImplementation("org.flywaydb:flyway-core")
@@ -86,7 +86,7 @@ dependencies {
     testImplementation("no.nav.tilleggsstonader-libs:test-util:$tilleggsstønaderLibsVersion")
 
     // Transitiv avhengighet fra mock-oauth2-server -> bcpix. Disse under er definert som dynamisk versjon, noe bygget vårt ikke vil ha noe av
-    testImplementation("org.bouncycastle:bcutil-jdk18on:1.85")
+    testImplementation("org.bouncycastle:bcutil-jdk18on:1.87")
     testImplementation("org.bouncycastle:bcprov-jdk18on:1.85")
 }
 
